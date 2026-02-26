@@ -34,6 +34,11 @@
   - [File Names and Format]
 ---
 ### Miscellaneous
+* #### fail2ban control: Web UI and API for fail2ban as docker container
+  - View the global status of Fail2ban
+  - See active jails and their details
+  - Ban/unban IP addresses
+  - see [dockerhub](https://hub.docker.com/r/oweitman/fail2bancontrol) and [github](https://github.com/oweitman/fail2bancontrol)
 * #### Fail2ban in PHP (powered by [Viktor Szépe](/szepeviktor)):
   - [Ban IP addresses on shared hosting where Fail2ban is not available](Ban-IP-addresses-on-shared-hosting-where-Fail2ban-is-not-available)
 * #### Fail2ban on OpenWRT:
