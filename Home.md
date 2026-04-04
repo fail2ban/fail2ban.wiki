@@ -15,6 +15,17 @@
 * [Fail2Ban and Docker](https://github.com/fail2ban/fail2ban/wiki/Fail2Ban-and-Docker)
 
 ---
+
+### Fail2ban UI
+  - Central dashboard for maintaining multiple Fail2ban instances (local and remote)
+  - Active jails, banned IPs overview, manual ban/unban, jail/filter management (create / edit / delete)
+  - Filter testing and hot-debugging features through the webUI on selected servers
+  - Integrated alert-providers such as email / webhook / Elasticsearch to parse and forward alerts
+  - **Repository:** https://github.com/swissmakers/fail2ban-ui  
+  - **Container image:** https://hub.docker.com/r/swissmakers/fail2ban-ui  
+  - **Docs:** [Installation](https://github.com/swissmakers/fail2ban-ui/blob/main/docs/installation.md) · [Configuration](https://github.com/swissmakers/fail2ban-ui/blob/main/docs/configuration.md) · [Troubleshooting](https://github.com/swissmakers/fail2ban-ui/blob/main/docs/troubleshooting.md)
+
+---
 ### FAQ
 * #### Banning
   - [Fail2ban does not detect some authentication failures or ban doesn't occur](How-fail2ban-works)
@@ -32,17 +43,15 @@
 * #### Directory, Files, and File Formats
   - [Directory Layout]
   - [File Names and Format]
+
 ---
 ### Miscellaneous
 
-* #### Fail2ban UI:
-  - Central dashboard for maintaining multiple Fail2ban instances (local and remote)
-  - Active jails, banned IPs overview, manual ban/unban, jail/filter management (create / edit / delete)
-  - Filter testing and hot-debugging features through the webUI on selected servers
-  - Integrated alert-providers such as email / webhook / Elasticsearch to parse and forward alerts
-  - **Repository:** https://github.com/swissmakers/fail2ban-ui  
-  - **Container image:** https://hub.docker.com/r/swissmakers/fail2ban-ui  
-  - **Docs:** [Installation](https://github.com/swissmakers/fail2ban-ui/blob/main/docs/installation.md) · [Configuration](https://github.com/swissmakers/fail2ban-ui/blob/main/docs/configuration.md) · [Troubleshooting](https://github.com/swissmakers/fail2ban-ui/blob/main/docs/troubleshooting.md)
+* #### fail2ban control: Web UI and API for fail2ban as docker container
+  - View the global status of Fail2ban
+  - See active jails and their details
+  - Ban/unban IP addresses
+  - see [dockerhub](https://hub.docker.com/r/oweitman/fail2bancontrol) and [github](https://github.com/oweitman/fail2bancontrol)
 
 * #### Fail2ban in PHP (powered by [Viktor Szépe](/szepeviktor)):
   - [Ban IP addresses on shared hosting where Fail2ban is not available](Ban-IP-addresses-on-shared-hosting-where-Fail2ban-is-not-available)
