@@ -30,8 +30,8 @@
 
 ---
 ### [UI, Controlling, Agents](https://github.com/fail2ban/fail2ban/wiki/UI,-Controlling,-Agents)
-* #### [Fail2ban Web Control](https://github.com/fail2ban/fail2ban/wiki/UI,-Controlling,-Agents#fail2ban-web-control)
-* #### [Fail2ban UI](https://github.com/fail2ban/fail2ban/wiki/UI,-Controlling,-Agents#fail2ban-ui)
+* [Fail2ban Web Control](https://github.com/fail2ban/fail2ban/wiki/UI,-Controlling,-Agents#fail2ban-web-control)
+* [Fail2ban UI](https://github.com/fail2ban/fail2ban/wiki/UI,-Controlling,-Agents#fail2ban-ui)
 
 ---
 ### Miscellaneous
