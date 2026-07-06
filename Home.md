@@ -43,3 +43,5 @@
   - [Developing and Troubleshooting Regex in Fail2ban](Developing-Regex-in-Fail2ban)
 * #### Sharing Fail2ban IP lists over the Internet with vallumd
   - https://codeberg.org/stintel/vallumd
+* #### Fail2ban notifier – real-time ban/unban notifications sent to Discord, Slack, Telegram, Teams, email, webhooks or any custom integration
+  - [https://github.com/eyeskiller/fail2ban-notifier](https://github.com/eyeskiller/fail2ban-notifier)
