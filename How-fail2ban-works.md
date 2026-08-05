@@ -74,9 +74,11 @@ It could have many reasons:
   (solution is to remove such whitelisting firewall rules for established connection or to extend action with some special handling dropping or rejecting the active established connection of intruder, using something like `tcpkill`, `killcx`, `ss`, etc);
   * there are some other firewalls/net-filters yet or even some white-listing rules with higher precedence than fail2ban, allowing banned connections or forwarding them somewhere (e. g. to docker container) before fail2ban rules would have an effect;<br/>
   (check all native tables and chains of lowest level net-filter sub-system, e. g. `iptables -Ln`, `nft list`, etc and resolve possible conflicts, e. g. remove rules allowing banned connections or reorder them below the fail2ban tables or chains, or switch to another banning action using net-filter better suitable for your system);
+  * you are using docker, and the docker FORWARD rule takes precedence, configure the chain as discussed in [#2376](https://github.com/fail2ban/fail2ban/issues/2376)
 - everything is correct with banning action, but there are no rules in chains or tables of net-filter at some point:
   * some service or tool may remove fail2ban tables or flush its chains accidently (for instance using `iptables-restore` without `-n` or `--noflush`) etc;
   * your net-filter sub-system is not multi-processing safe, for example changing of some tables from two processes i. e. fail2ban and some service simultaneously loses modification of fail2ban (last wins);
+  * on Debian, the default configuration is set to use `nftables` (see `jail.d/defaults-debian.conf`). This needs to be explictly enabled, or switch back to `iptables` by setting copying the `banaction` and `banaction_allports` from `jail.conf` to `jail.local`
 - there are `Unban` messages in fail2ban log immediately or short time after the intruder gets banned (so it gets unbanned too early):
   * either your `bantime` is too small (increase this value);
   * or the fail2ban or the monitored service are affected by the time-zone issue (times are different in those logs);
